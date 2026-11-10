@@ -98,26 +98,40 @@ const mapEmbedUrl =
                         View on Google Maps →
                       </a>
 
-                      <div className="mt-3 space-y-1 text-sm text-slate-600">
-                        <p>
-                          <span className="font-semibold text-slate-800">
-                            Email:
-                          </span>{' '}
-                          <a
-                            href="mailto:wasajhang@gmail.com"
-                            className="text-[#075985] hover:underline"
-                          >
-                            wasajhang@gmail.com
-                          </a>
-                        </p>
+                     <div className="mt-3 space-y-2 text-sm text-slate-600">
+  <p>
+    <span className="font-semibold text-slate-800">Email:</span>{' '}
+    <a
+      href="mailto:wasajhang@gmail.com"
+      className="text-[#075985] hover:underline"
+    >
+      wasajhang@gmail.com
+    </a>
+  </p>
+<p>
+    <span className="font-semibold text-slate-800">Phone:</span>{' '}
+    <a
+      href="tel:+92 317 8600047"
+      className="text-[#075985] hover:underline"
+    >
+      +92 317 8600047
+    </a>
+  </p>
+  <p>
+    <span className="font-semibold text-slate-800">PTCL:</span>{' '}
+    <a
+      href="tel:0479200329"
+      className="text-[#075985] hover:underline"
+    >
+      047-9200329
+    </a>
+  </p>
 
-                        <p>
-                          <span className="font-semibold text-slate-800">
-                            Office Hours:
-                          </span>{' '}
-                          Monday–Saturday, 9:00 AM–5:00 PM
-                        </p>
-                      </div>
+  <p>
+    <span className="font-semibold text-slate-800">Office Hours:</span>{' '}
+    Monday–Saturday, 9:00 AM–5:00 PM
+  </p>
+</div>
                     </div>
                   </div>
                 </div>

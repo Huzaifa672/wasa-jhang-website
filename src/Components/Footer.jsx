@@ -145,7 +145,17 @@ function FooterTest() {
         +92 317 8600047
       </a>
     </div>
-
+    <div>
+  <p className="font-medium text-slate-200">
+    PTCL 
+  </p>
+  <a
+    href="tel:0479200329"
+    className="mt-1 inline-block text-slate-400 transition hover:text-white"
+  >
+    047-9200329
+  </a>
+</div>
     <div>
       <p className="font-medium text-slate-200">
         Email
