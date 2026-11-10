@@ -1,4 +1,4 @@
-
+import aboutImage from '../assets/about.webp'
 function About() {
   return (
     <main className="min-h-screen bg-slate-50">
@@ -53,7 +53,7 @@ function About() {
 
           <div
             className="relative min-h-[260px] overflow-hidden rounded-2xl bg-cover bg-center shadow-md ring-1 ring-slate-200 md:min-h-[340px]"
-            style={{ backgroundImage: "url('/src/assets/about.webp')" }}
+            style={{ backgroundImage: `url(${aboutImage})` }}
           >
             <div className="absolute inset-0 bg-gradient-to-t from-[#061D33]/85 via-[#061D33]/15 to-transparent" />
             <div className="absolute bottom-5 left-5 right-5 text-white">
