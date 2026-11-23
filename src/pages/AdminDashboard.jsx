@@ -121,8 +121,50 @@ export default function AdminDashboard() {
     );
   }
 
+  const tools = [
+    {
+      title: 'Notices & Announcements',
+      description:
+        'Create, edit, publish, archive or delete public notices and announcements.',
+      icon: '📢',
+      link: '/admin/manage-notices',
+      button: 'Manage Notices',
+      color: 'sky',
+    },
+    {
+      title: 'Manage Tenders',
+      description:
+        'Create, edit, publish, archive and manage tender records and PDF documents.',
+      icon: '📄',
+      link: '/admin/manage-tenders',
+      button: 'Manage Tenders',
+      color: 'teal',
+    },
+    {
+      title: 'Manage Projects',
+      description:
+        'Add, edit, publish, archive and manage project details, photos and progress information.',
+      icon: '🏗️',
+      link: '/admin/manage-projects',
+      button: 'Manage Projects',
+      color: 'sky',
+    },
+    {
+      title: 'Manage GIS',
+      description:
+        'Manage GIS layers, infrastructure locations, geographical datasets and map information.',
+      icon: '🗺️',
+      link: '/admin/manage-gis',
+      button: 'Manage GIS',
+      color: 'teal',
+      isNew: true,
+    },
+  ];
+
   return (
     <main className="min-h-screen bg-slate-50">
+
+      {/* HEADER */}
       <header className="relative overflow-hidden bg-gradient-to-r from-[#061D33] via-[#073B5C] to-[#075985] text-white">
         <div className="pointer-events-none absolute -right-16 -top-28 h-72 w-72 rounded-full border border-white/10" />
         <div className="pointer-events-none absolute -bottom-28 right-48 h-56 w-56 rounded-full bg-teal-300/10 blur-3xl" />
@@ -137,9 +179,11 @@ export default function AdminDashboard() {
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-200">
                 WASA Jhang
               </p>
+
               <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
                 Admin Dashboard
               </h1>
+
               <p className="mt-1 text-sm text-sky-100">
                 Website content management
               </p>
@@ -159,6 +203,8 @@ export default function AdminDashboard() {
       </header>
 
       <section className="mx-auto max-w-7xl px-5 py-8 sm:px-8 sm:py-10 lg:px-10">
+
+        {/* WELCOME SECTION */}
         <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
             <div className="min-w-0">
@@ -171,7 +217,8 @@ export default function AdminDashboard() {
               </h2>
 
               <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
-                Manage and publish official notices, announcements and tender notices for the WASA Jhang website.
+                Manage and publish official notices, announcements, tenders,
+                projects and GIS information for the WASA Jhang website.
               </p>
             </div>
 
@@ -201,12 +248,14 @@ export default function AdminDashboard() {
           )}
         </div>
 
+        {/* MANAGEMENT TOOLS */}
         <div className="mt-9">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700">
                 Website Tools
               </p>
+
               <h2 className="mt-2 text-xl font-bold text-[#061D33] sm:text-2xl">
                 Content Management
               </h2>
@@ -218,75 +267,65 @@ export default function AdminDashboard() {
           </div>
 
           <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
-            {/* EXISTING NOTICES CARD */}
-            <article className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-sky-200 hover:shadow-lg sm:p-7">
-              <div className="flex items-start justify-between gap-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-50 to-teal-50 text-2xl ring-1 ring-slate-200">
-                  📢
+
+            {tools.map((tool) => (
+              <article
+                key={tool.title}
+                className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-sky-200 hover:shadow-lg sm:p-7"
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-50 to-teal-50 text-2xl ring-1 ring-slate-200">
+                    {tool.icon}
+                  </div>
+
+                  <span
+                    className={`rounded-full px-3 py-1 text-xs font-semibold 
+                      tool.isNew
+                        ? 'bg-blue-50 text-blue-800'
+                       
+                    `}
+                  >
+                    {tool.isNew  }
+                  </span>
                 </div>
 
-                <span className="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
-                  Available
-                </span>
-              </div>
+                <h3 className="mt-5 text-xl font-bold text-slate-900">
+                  {tool.title}
+                </h3>
 
-              <h3 className="mt-5 text-xl font-bold text-slate-900">
-  Notices &amp; Announcements
-</h3>
+                <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">
+                  {tool.description}
+                </p>
 
-              <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">
-                Create, edit, publish, archive or delete public notices and tender announcements from one place.
-              </p>
+                <Link
+                  to={tool.link}
+                  className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-white transition focus:outline-none focus:ring-2 focus:ring-offset-2 ${
+                    tool.color === 'teal'
+                      ? 'bg-teal-700 hover:bg-teal-800 focus:ring-teal-600'
+                      : 'bg-[#075985] hover:bg-[#061D33] focus:ring-sky-600'
+                  }`}
+                >
+                  {tool.button}
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform group-hover:translate-x-1"
+                  >
+                    →
+                  </span>
+                </Link>
+              </article>
+            ))}
 
-              <Link
-                to="/admin/manage-notices"
-                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#075985] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#061D33] focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2"
-              >
-                Manage Notices
-                <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">
-                  →
-                </span>
-              </Link>
-            </article>
-
-            {/* NEW SEPARATE TENDER MANAGEMENT CARD */}
-            <article className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-lg sm:p-7">
-              <div className="flex items-start justify-between gap-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-50 to-sky-50 text-2xl ring-1 ring-slate-200">
-                  📄
-                </div>
-
-                <span className="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
-                  Available
-                </span>
-              </div>
-
-              <h3 className="mt-5 text-xl font-bold text-slate-900">
-                Manage Tenders
-              </h3>
-
-              <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">
-                Create, edit, publish, archive and manage tender records and PDF documents separately from notices.
-              </p>
-
-              <Link
-                to="/admin/manage-tenders"
-                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-teal-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2"
-              >
-                Manage Tenders
-                <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">
-                  →
-                </span>
-              </Link>
-            </article>
           </div>
         </div>
 
+        {/* FOOTER */}
         <div className="mt-10 border-t border-slate-200 pt-5">
           <p className="text-center text-xs leading-5 text-slate-500">
             WASA Jhang · Administration Portal
           </p>
         </div>
+
       </section>
     </main>
   );

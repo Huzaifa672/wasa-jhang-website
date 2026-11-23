@@ -1,6 +1,25 @@
-import { AlignHorizontalJustifyStart } from "lucide-react"
-import { FaNodeJs } from "react-icons/fa"
-import { TbBiohazardFilled, TbTagStarred } from "react-icons/tb"
+import { isAuthRefreshDiscardedError } from "@supabase/supabase-js"
+import { AlignHorizontalJustifyStart, AlignLeft, HardHatIcon, Hd, Kayak, NfcIcon, NotebookDotIcon, PcCase, WashingMachine } from "lucide-react"
+import { BiDotsHorizontal, BiInjection, BiNetworkChart, BiObjectsVerticalBottom } from "react-icons/bi"
+import { BsHurricane, BsJournalRichtext } from "react-icons/bs"
+import { CgFormatHeading, CgVercel } from "react-icons/cg"
+import { DiSafari } from "react-icons/di"
+import { FaHandHoldingMedical, FaJsfiddle, FaNodeJs, FaOtter } from "react-icons/fa"
+import { FaFaceFlushed, FaJetFighter } from "react-icons/fa6"
+import { FiFacebook } from "react-icons/fi"
+import { GiNinjaHeroicStance } from "react-icons/gi"
+import { HiEmojiSad, HiOutlineDotsHorizontal, HiUserAdd } from "react-icons/hi"
+import { HiAdjustmentsHorizontal, HiHandRaised, HiHandThumbUp } from "react-icons/hi2"
+import { ImHackernews, ImMail4 } from "react-icons/im"
+import { IoNotificationsCircleSharp } from "react-icons/io5"
+import { MdNoBackpack } from "react-icons/md"
+import { PiFlagBanner, PiUserSwitchDuotone } from "react-icons/pi"
+import { SiApachedolphinscheduler, SiJinja, SiJohndeere, SiNikon, SiVuedotjs } from "react-icons/si"
+import { TbBiohazardFilled, TbJewishStarFilled, TbTagStarred } from "react-icons/tb"
+import { TiHeartFullOutline } from "react-icons/ti"
+import { VscJersey } from "react-icons/vsc"
+import { href, NavLink } from "react-router-dom"
+import { jsxDEV } from "react/jsx-dev-runtime"
 import { kernel } from "sharp"
 
 ```jsx
@@ -189,3 +208,17 @@ function Footer() {
 
 export default Footer
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+

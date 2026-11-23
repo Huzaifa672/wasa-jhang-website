@@ -232,7 +232,6 @@ function About() {
                 wastewater management in Jhang.
               </p>
             </div>
-
             <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
               <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-sky-50 text-xl">ℹ️</div>
               <h3 className="mt-4 text-xl font-bold text-slate-900">Citizen Support</h3>

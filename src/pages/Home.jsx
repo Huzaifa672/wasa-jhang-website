@@ -5,53 +5,66 @@ import aboutImage from "../assets/about.webp";
 function Home() {
   return (
     <main>
-      {/* =====================================================
-          HERO
-      ===================================================== */}
-      <section className="relative overflow-hidden bg-[#061D33]">
-        <div className="absolute inset-0">
-          <img
-            src={heroImage}
-            alt="WASA Jhang infrastructure"
-            className="h-full w-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#061D33]/80 via-[#061D33]/35 to-transparent" />
-        </div>
 
-        <div className="relative mx-auto flex min-h-[330px] max-w-7xl items-center px-6 py-7 lg:px-8">
-          <div className="max-w-2xl text-white">
-            <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-200">
-              Sanitation | Sewerage | A Better Jhang
-            </p>
+     
+{/* =====================================================
+    HERO
+===================================================== */}
+<section className="relative isolate h-[calc(100svh-155px)] min-h-[430px] max-h-[620px] overflow-hidden bg-[#061D33]">
+  {/* Background Image */}
+  <div className="absolute inset-0">
+    <img
+      src={heroImage}
+      alt="WASA Jhang water and sewerage infrastructure"
+      className="h-full w-full object-cover object-center"
+    />
 
-            <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl">
-              Water &amp; Sanitation Agency
-              <span className="block text-sky-400">Jhang</span>
-            </h1>
+    {/* Text readability overlay */}
+    <div className="absolute inset-0 bg-gradient-to-r from-[#061D33]/35 via-[#061D33]/15 to-transparent" />
+<div className="absolute inset-0 bg-gradient-to-t from-[#061D33]/10 via-transparent to-transparent" />
+  </div>
 
-            <p className="mt-2 max-w-xl text-sm leading-6 text-slate-100 sm:text-base">
-              Supporting sewerage services and a cleaner environment for the
-              people of Jhang.
-            </p>
+  {/* Hero Content */}
+  <div className="relative mx-auto flex h-full max-w-7xl items-center px-6 py-8 lg:px-8">
+    <div className="max-w-xl text-white">
+      <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-sky-200 sm:text-sm">
+        Sanitation | Sewerage | A Better Jhang
+      </p>
 
-            <div className="mt-5 flex flex-wrap gap-3">
-              <Link
-                to="/services"
-                className="rounded-md bg-[#0F8FE8] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#087AC8]"
-              >
-                Explore Services <span className="ml-2">→</span>
-              </Link>
+      <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+        WASA Jhang
+      </h1>
 
-              <Link
-                to="/projects"
-                className="rounded-md border border-white/80 bg-white/5 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white/15"
-              >
-                View Projects <span className="ml-2">→</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <div className="mt-4 h-1 w-20 rounded-full bg-sky-400" />
+
+      <p className="mt-5 max-w-lg text-base font-semibold leading-7 text-white sm:text-lg">
+        Committed to Providing Clean Water and Efficient Sewerage Services
+      </p>
+
+      <p className="mt-3 max-w-lg text-sm leading-6 text-slate-100 sm:text-base">
+        Supporting sewerage services and a cleaner environment for the people
+        of Jhang.
+      </p>
+
+      <div className="mt-7 flex flex-wrap gap-3">
+        <Link
+          to="/services"
+          className="rounded-md bg-[#0F8FE8] px-6 py-3 text-sm font-bold text-white shadow-lg transition hover:bg-[#087AC8]"
+        >
+          Explore Services <span className="ml-2">→</span>
+        </Link>
+
+        <Link
+          to="/projects"
+          className="rounded-md border border-white/80 bg-white/10 px-6 py-3 text-sm font-bold text-white backdrop-blur-sm transition hover:bg-white/20"
+        >
+          View Projects <span className="ml-2">→</span>
+        </Link>
+      </div>
+    </div>
+  </div>
+</section>
+
 
       {/* =====================================================
           QUICK ACCESS

@@ -27,28 +27,29 @@ const leadership = [
       'Oversees development initiatives and coordinates infrastructure improvement projects.',
   },
   {
-    role: 'Director Finance',
-    name: 'Abdul Rauf Butt',
-    initials: 'DF',
-    description:
-      'Supports financial administration, budgeting, and related financial matters.',
-  },
+  role: 'Director Finance',
+  name: 'Abdul Raouf Butt',
+  image: '/team/director-finance.webp',
+  initials: 'DF',
+  description:
+    'Supports financial administration, budgeting, and related financial matters.',
+},
 ]
 
 const assistantDirectors = [
   {
     role: 'Assistant Director Saddar',
-    name: 'Tassadaq Shah',
+    name: 'Tassadaque Abbas Shah',
     initials: 'TS',
   },
   {
     role: 'Assistant Director Satellite Town Jhang',
-    name: 'Fiyyaz Hussain',
+    name: 'Fiaz Hussain',
     initials: 'FH',
   },
   {
     role: 'Assistant Director Jhang City',
-    name: 'Saleem Raza',
+    name: 'Muhammad Saleem',
     initials: 'SR',
   },
 ]

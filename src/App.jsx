@@ -5,6 +5,7 @@ import { useEffect } from 'react'
 import Navbar from './Components/Navbar'
 import Footer from './Components/Footer.jsx'
 import WhatsAppButton from './Components/WhatsAppButton'
+
 import Home from './pages/Home.jsx'
 import About from './pages/About'
 import ManagingDirector from './pages/ManagingDirector.jsx'
@@ -15,11 +16,18 @@ import Projects from './pages/Projects'
 import Notices from './pages/Notices'
 import Tenders from './pages/Tenders.jsx'
 import Contact from './pages/Contact'
+
 import AdminLogin from './pages/AdminLogin.jsx'
 import ResetPassword from './pages/ResetPassword.jsx'
 import AdminDashboard from './pages/AdminDashboard.jsx'
 import ManageNotices from './pages/ManageNotices.jsx'
 import ManageTenders from './pages/ManageTenders.jsx'
+import ManageProjects from './pages/ManageProjects.jsx'
+import ManageGIS from './pages/ManageGIS.jsx'
+import ManageGISEditor from './pages/ManageGISEditor.jsx'
+
+import GISMap from './pages/GISMap.jsx'
+
 function ScrollToTop() {
   const { pathname } = useLocation()
 
@@ -36,11 +44,12 @@ function ScrollToTop() {
 
 function AppLayout() {
   const { pathname } = useLocation()
+
   const isAdminRoute =
-  pathname === '/admin-login' ||
-  pathname === '/reset-password' ||
-  pathname === '/admin' ||
-  pathname.startsWith('/admin/')
+    pathname === '/admin-login' ||
+    pathname === '/reset-password' ||
+    pathname === '/admin' ||
+    pathname.startsWith('/admin/')
 
   return (
     <>
@@ -64,10 +73,19 @@ function AppLayout() {
         <Route path="/contact" element={<Contact />} />
 
         <Route path="/admin-login" element={<AdminLogin />} />
-<Route path="/reset-password" element={<ResetPassword />} />
-<Route path="/admin" element={<AdminDashboard />} />
-<Route path="/admin/manage-notices" element={<ManageNotices />} />
-<Route path="/admin/manage-tenders" element={<ManageTenders />} />
+        <Route path="/reset-password" element={<ResetPassword />} />
+        <Route path="/admin" element={<AdminDashboard />} />
+        <Route path="/admin/manage-notices" element={<ManageNotices />} />
+        <Route path="/admin/manage-tenders" element={<ManageTenders />} />
+        <Route path="/admin/manage-projects" element={<ManageProjects />} />
+        <Route path="/admin/manage-gis" element={<ManageGIS />} />
+        <Route
+          path="/admin/manage-gis-editor"
+          element={<ManageGISEditor />}
+        />
+
+        <Route path="/gis" element={<GISMap />} />
+
         <Route
           path="*"
           element={

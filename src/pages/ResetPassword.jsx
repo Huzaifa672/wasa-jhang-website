@@ -26,7 +26,7 @@ export default function ResetPassword() {
         );
       } else if (data.session) {
         setReady(true);
-      } else {
+      } else { 
         setError(
           'The password reset link is invalid or has expired. Please request a new link.'
         );

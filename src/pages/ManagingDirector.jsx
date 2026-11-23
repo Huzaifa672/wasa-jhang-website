@@ -25,9 +25,11 @@ export default function ManagingDirector() {
             <p className="text-sm font-semibold uppercase tracking-wider text-teal-700">
               Leadership
             </p>
+
             <h2 className="mt-2 text-2xl font-bold text-[#073B5C]">
               Syed Saulat Raza
             </h2>
+
             <p className="mt-1 font-medium text-slate-600">
               Managing Director, WASA Jhang
             </p>
@@ -38,6 +40,7 @@ export default function ManagingDirector() {
               citizens' concerns through responsible management and continuous
               improvement.
             </p>
+
             <p className="mt-3 text-sm text-slate-500">
               Official message subject to approval by the relevant authority.
             </p>
@@ -45,33 +48,38 @@ export default function ManagingDirector() {
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2">
+          {/* OUR MISSION */}
           <article
             id="mission"
             className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm"
           >
             <div className="text-3xl">🎯</div>
+
             <h2 className="mt-3 text-xl font-bold text-[#073B5C]">
               Our Mission
             </h2>
+
             <p className="mt-3 leading-7 text-slate-600">
-              To provide reliable sewerage and drainage services, maintain
-              public infrastructure, respond to citizens' complaints, and
-              promote a cleaner and healthier environment in Jhang.
+              To provide reliable sewerage and drainage services while
+              maintaining public infrastructure and ensuring a cleaner
+              environment in Jhang.
             </p>
           </article>
 
+          {/* OUR VISION */}
           <article
             id="vision"
             className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm"
           >
             <div className="text-3xl">🌟</div>
+
             <h2 className="mt-3 text-xl font-bold text-[#073B5C]">
               Our Vision
             </h2>
+
             <p className="mt-3 leading-7 text-slate-600">
-              To work towards a cleaner, healthier, and better-managed Jhang
-              through improved infrastructure, efficient operations, and
-              responsive public services.
+              To make Jhang a cleaner and healthier city through efficient
+              infrastructure and responsive public services.
             </p>
           </article>
         </div>

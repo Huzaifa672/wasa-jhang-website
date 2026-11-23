@@ -28,6 +28,7 @@ function Navbar() {
     { name: 'Services', path: '/services' },
     { name: 'Projects', path: '/projects' },
     { name: 'Notices', path: '/notices' },
+    { name: 'GIS Map', path: '/gis' },
   ]
 
   const aboutLinks = [
@@ -105,7 +106,6 @@ function Navbar() {
             {/* Social Media Icons */}
             <div className="flex shrink-0 items-center gap-1 sm:gap-2">
 
-              {/* WASA Jhang Facebook */}
               <SocialIcon
                 href="https://www.facebook.com/wasajhang"
                 label="WASA Jhang on Facebook"
@@ -115,7 +115,6 @@ function Navbar() {
                 </svg>
               </SocialIcon>
 
-              {/* WASA Jhang Instagram */}
               <SocialIcon
                 href="https://www.instagram.com/wasajhang/?hl=en"
                 label="WASA Jhang on Instagram"
@@ -127,20 +126,18 @@ function Navbar() {
                 </svg>
               </SocialIcon>
 
-              {/* Punjab WASA LinkedIn */}
               <SocialIcon
-               href="https://www.linkedin.com/in/wasa-jhang-012a93396/"
-  label="LinkedIn"
+                href="https://www.linkedin.com/in/wasa-jhang-012a93396/"
+                label="LinkedIn"
               >
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
                   <path d="M5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM3.6 9h3.2v11.4H3.6V9Zm5.2 0h3.1v1.6h.1a3.4 3.4 0 0 1 3.1-1.9c3.3 0 3.9 2.2 3.9 5v6.7h-3.2v-5.9c0-1.4 0-3.1-1.9-3.1s-2.1 1.5-2.1 3v6H8.8V9Z" />
                 </svg>
               </SocialIcon>
 
-              {/* Punjab WASA X */}
               <SocialIcon
-                 href="https://x.com/wasajhang"
-  label="X"
+                href="https://x.com/wasajhang"
+                label="X"
               >
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
                   <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 13.9 4.9 22H1.8l7.3-8.4L.8 2h6.5l4.5 7.5L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z" />
@@ -150,11 +147,9 @@ function Navbar() {
 
             <span className="h-4 w-px shrink-0 bg-white/40" aria-hidden="true" />
 
-            {/* Agency Name */}
             <span className="min-w-0 text-right text-[9px] font-medium leading-tight text-sky-100 sm:text-xs">
               Water and Sanitation Agency (WASA) Jhang
             </span>
-
           </div>
         </div>
       </div>
@@ -168,7 +163,6 @@ function Navbar() {
 
           <div className="z-10 flex h-full shrink-0 items-center gap-2 bg-[#061D33] px-3 sm:px-5">
             <span aria-hidden="true">📢</span>
-
             <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
               Announcements
             </span>
@@ -177,7 +171,6 @@ function Navbar() {
           <div className="min-w-0 flex-1 overflow-hidden">
             {announcements.length > 0 ? (
               <div className="announcement-track flex w-max items-center">
-
                 {[1, 2].map((copy) => (
                   <div
                     key={copy}
@@ -198,17 +191,13 @@ function Navbar() {
                           {notice.title}
                         </Link>
 
-                        <span
-                          aria-hidden="true"
-                          className="text-sky-200"
-                        >
+                        <span aria-hidden="true" className="text-sky-200">
                           ◆
                         </span>
                       </div>
                     ))}
                   </div>
                 ))}
-
               </div>
             ) : (
               <div className="px-4 text-xs font-medium sm:text-sm">
@@ -241,7 +230,6 @@ function Navbar() {
               <h1 className="text-lg font-bold leading-tight text-[#082F49] md:text-xl">
                 WASA Jhang
               </h1>
-
               <p className="text-[11px] font-medium text-slate-500 md:text-xs">
                 Water & Sanitation Agency
               </p>
@@ -261,7 +249,6 @@ function Navbar() {
                 {({ isActive }) => (
                   <>
                     {link.name}
-
                     {isActive && (
                       <span className="absolute -bottom-[17px] left-0 h-0.5 w-full rounded-full bg-gradient-to-r from-[#075985] to-[#0F766E]" />
                     )}
@@ -326,7 +313,6 @@ function Navbar() {
                 {({ isActive }) => (
                   <>
                     {link.name}
-
                     {isActive && (
                       <span className="absolute -bottom-[17px] left-0 h-0.5 w-full rounded-full bg-gradient-to-r from-[#075985] to-[#0F766E]" />
                     )}
@@ -438,7 +424,7 @@ function Navbar() {
               >
                 <path
                   fillRule="evenodd"
-                  d="M5.22 7.22a.75.75 0 011.06 0L10 10.94l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 8.28a.75.75 0 010-1.06z"
+                  d="M5.22 7.22a.75.75 0 011.06 0L10 10.94l3.72-3.72a.75.75 0 011.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 8.28a.75.75 0 010-1.06z"
                   clipRule="evenodd"
                 />
               </svg>
